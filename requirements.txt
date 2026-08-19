@@ -1,3 +1,2 @@
 flet
-supabase
-openpyxl
+flet-web
